@@ -19,6 +19,8 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
+import utils.transport
+import utils.session
 API_BASE_URL = os.environ.get("API_BASE_URL", "http://localhost:3000")
 
 
