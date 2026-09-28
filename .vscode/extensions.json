@@ -1,9 +1,7 @@
 {
-  "recommendations": [
-    "esbenp.prettier-vscode",
-    "Prisma.prisma",
-    "bradlc.vscode-tailwindcss",
-    "dbaeumer.vscode-eslint"
-  ],
-  "unwantedRecommendations": []
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
